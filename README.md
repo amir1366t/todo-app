@@ -1,2 +1,3 @@
 # todo-app
 feat: initialize todo app with basic structure and README
+feat: add add and delete todo functionality
